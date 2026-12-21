@@ -57,9 +57,9 @@ export const createRangeClass = /* #__PURE__ */ factory(name, dependencies, () =
     if (hasEnd && isFraction(end)) end = end.valueOf()
     if (hasStep && isFraction(step)) step = step.valueOf()
 
-    this.start = hasStart ? parseFloat(start) : 0
-    this.end = hasEnd ? parseFloat(end) : 0
-    this.step = hasStep ? parseFloat(step) : 1
+    this.start = hasStart ? Number.parseFloat(start) : 0
+    this.end = hasEnd ? Number.parseFloat(end) : 0
+    this.step = hasStep ? Number.parseFloat(step) : 1
     if (hasStep && nearlyEqual(this.step, 0)) {
       throw new Error('Step must not be zero')
     }
@@ -96,7 +96,7 @@ export const createRangeClass = /* #__PURE__ */ factory(name, dependencies, () =
 
     const args = str.split(':')
     const nums = args.map(function (arg) {
-      return parseFloat(arg)
+      return Number.parseFloat(arg)
     })
 
     const invalid = nums.some(function (num) {
