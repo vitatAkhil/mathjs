@@ -43,7 +43,7 @@
     "@babel/register": "7.28.6",
     "@types/assert": "1.5.11",
     "@types/mocha": "10.0.10",
-    "@typescript-eslint/eslint-plugin": "8.73.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.76.0",
     "assert": "2.1.0",
     "babel-loader": "^10.1.1",
