@@ -59,7 +59,7 @@
     "eslint-plugin-mocha": "10.5.0",
     "eslint-plugin-n": "16.6.2",
     "eslint-plugin-prettier": "5.5.7",
-    "eslint-plugin-promise": "6.6.0",
+    "eslint-plugin-promise": "^7.3.0",
     "expect-type": "^1.4.0",
     "fancy-log": "2.0.0",
     "glob": "14.0.6",
